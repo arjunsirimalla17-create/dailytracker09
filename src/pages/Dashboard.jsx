@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import TaskCard from '../components/TaskCard';
 import HabitTracker from '../components/HabitTracker';
+import AISuggestions from '../components/AISuggestions';
 import { useTasks } from '../context/TaskContext';
 import { Plus, ListFilter, Search, Mic } from 'lucide-react';
 
@@ -188,6 +189,7 @@ const Dashboard = () => {
                 {/* Sidebar Panel */}
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
                     <HabitTracker />
+                    <AISuggestions />
 
                     <div className="card glass">
                         <h3 style={{ fontSize: '1.1rem', fontWeight: 700, marginBottom: '1rem' }}>Upcoming Deadline</h3>
